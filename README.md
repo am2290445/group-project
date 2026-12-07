@@ -1,1 +1,1 @@
-# group-projecy
+# group-project
