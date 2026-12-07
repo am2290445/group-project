@@ -1,25 +1,40 @@
 # Tastee Cafe - Group Project 
 
-This repository contains the shared work for our IS117 Tastee Cafe group project. We are researching café websites and using what we learn to make and test design choices for the Tastee Cafe project.
+Tastee Cafe ☕ — IS117 Group Project
 
-## Research
+**Status:** Separate Build A and Build B pages are prepared in the project files. GitHub Pages deployment and real peer checks are pending. Tastee Cafe is a classroom concept; the sample menu is not an actual café menu.
 
-See [RESEARCH.md](RESEARCH.md) for the café comparison, source links and access dates, possible customers, product-presentation ideas, assumptions to test, peer feedback, and research still in progress.
+**Research question:** How can a student quickly understand the café concept and decide whether an example menu option fits their needs?
 
-**Project plan:** [Tastee Cafe site plan](RESEARCH.md#tastee-cafe-site-plan) — customer goal, approaches, user stories, work split, reviews, checks, and submission checklist.
+## Start here
+
+- [Research record and source links](RESEARCH.md)
+- [Plan](PLAN.md#plan)
+- [Build A/B](PLAN.md#build-a-b)
+- [Improve](PLAN.md#improve)
+- [Team contributions and peer-review log](PLAN.md#team-contributions-and-peer-review)
+- [Project hub](index.html) *(published GitHub Pages link: add after deployment)*
 
 ## Project links
 
-- **Repository:** [https://github.com/am2290445/group-project](https://github.com/am2290445/group-project)
-- **Live site:** [Add the published site link when available]
+- **Repository:** [am2290445/group-project](https://github.com/am2290445/group-project)
+- **Build A:** [build-a/](https://am2290445.github.io/group-project/build-a/) *(expected Pages URL; verify after publishing)*
+- **Build B:** [build-b/](https://am2290445.github.io/group-project/build-b/) *(expected Pages URL; verify after publishing)*
+- **Build record:** [PLAN.md](PLAN.md#build-a-b)
 
 ## Team
 
-| Team member | GitHub username | Contribution |
-| --- | --- | --- |
-| [Mishal Khurshid] | [@mishkhurshid] | [Research, source checking, design, or other completed work] 
-| [Aryanna Mason] | [@am2290445] | [Research, source checking, design, or other completed work] |
+The linked example project records work by Mishal Khurshid (@mishkhurshid) and Aryanna (@am2290445). See [the contribution record](PLAN.md#team-contributions-and-peer-review); proposed Build A/B roles are separated from completed contributions.
 
-## Project status
+## Review request
 
-Research and project details are still being completed. Update the placeholders when the team confirms the information.
+Open the [research record](RESEARCH.md), check one original source, and follow an observation to a planned design decision and test. Record feedback and the team’s decision in a GitHub issue. Do not report a test or reviewer response until it has happened.
+
+## Repository layout
+
+- `assets/` — shared style sheet and demo JavaScript.  
+- `build-a/` — Build A, menu-first site.  
+- `build-b/` — Build B, occasion-first site.  
+- `index.html` — project hub linking to both builds.  
+- `PLAN.md` — Plan, Build A/B, and Improve record.  
+- `RESEARCH.md` — café comparison and source notes.
