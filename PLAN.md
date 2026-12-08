@@ -53,19 +53,6 @@ Do not collect names, email addresses, phone numbers, location, or payment detai
 
 Fill in actual owners and reviewers. Each work item needs a different reviewer. Assignments are open until the team confirms names and responsibilities.
 
-| Work | Owner (name / GitHub username) | Different reviewer (name / GitHub username) | Evidence to add after completion |
-| --- | --- | --- | --- |
-| Design and research: confirm the customer task, review sources, choose the two visual directions. | [Assign] | [Assign] | Notes or sketch and reviewer feedback. |
-| Build A: bright page, coffee menu, bag, and labeled pretend rewards preview. | [Assign] | [Assign] | Files or commit plus the reviewer’s check. |
-| Build B: earthy page and matching menu and bag flow. | [Assign] | [Assign] | Files or commit plus the reviewer’s check. |
-| Test and improve: keyboard, phone, bag reload, outside-peer comparison, revision, and retry. | [Assign] | [Assign] | Actual results, issue link, change link, and reviewer retry. |
-
-Ask a real classmate outside the team to explain the customer task back: “Who is the site for, what are they trying to do, and what should they see at the end?” Do not fill in the record until that conversation occurs. Roleplay may help generate questions but does not count as peer feedback.
-
-- **Peer name or initials (with permission):** [Add after asking]
-- **Date and explain-back:** [Record their real words or a faithful summary]
-- **What changed because of it:** [Record the actual revision, or explain why none was needed]
-
 ### AI review, checks, and measurement
 
 Review AI suggestions one decision at a time. Start with the customer and task, then the two visual directions, then the user stories and checks. Read and revise each suggestion before asking for code. Check factual suggestions against the research sources. Record what was accepted, changed, or rejected and why.
@@ -82,5 +69,3 @@ Review AI suggestions one decision at a time. Start with the customer and task, 
 - **Build A expected Pages link:** https://am2290445.github.io/group-project/build-a/ *(verify after deployment)*
 - **Build B expected Pages link:** https://am2290445.github.io/group-project/build-b/ *(verify after deployment)*
 - **Publishing setup:** `.github/workflows/deploy.yml` is prepared to publish the static site after a push to `main`. In repository Settings → Pages, choose **GitHub Actions** as the source, then verify the workflow run and both live URLs.
-- **Team names, usernames, and actual contributions:** [Add after the team confirms and completes work]
-- **Peer feedback that shaped the plan:** [Add after the real peer explain-back]
