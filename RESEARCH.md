@@ -5,8 +5,6 @@
 **Sources checked:** December 7, 2026, unless a publication date is shown.  
 **Research status:** Initial desk research. The proposed Tastee Cafe audience, menu, prices, schedule, and design have not been validated with customers or an operating business.
 
-> **How to read this document:** “Source finding” describes what a cited source showed. “Design implication” is our interpretation. “Assumption to test” is an open question, not a research result.
-
 ## Research question
 
 When someone opens a café website on a phone or computer, what should they see first to help them decide what to order or learn more? We reviewed official websites for Dunkin’, Starbucks, and Hamilatte, then used the observations to frame a small comparison for the proposed Tastee Cafe concept.
