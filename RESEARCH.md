@@ -102,16 +102,6 @@ Basic coffee and flavors are illustrative product ideas, not a confirmed recipe 
 
 Record the number of people tested and their actual actions. One peer’s result is useful feedback for revision but cannot represent all customers.
 
-## Source-checking practice
-
-- Open the original source and record its link plus the date checked. For news coverage, record the publication date too.
-- Attribute business descriptions and product claims to the business; do not repeat marketing claims as independently proven facts.
-- Recheck menus, prices, hours, promotions, ordering options, and availability before using them because these details can change.
-- Keep observations, interpretations, proposed features, and assumptions visibly separate.
-- If a source conflicts with another or is unclear, mark the point unconfirmed and do not build it into the concept as fact.
-- Check AI suggestions against the linked source. Remove unsupported claims and record what the team accepted or changed.
-- If the project later uses media with spoken content, include a transcript or captions.
-
 ## Sources
 
 All live webpages below were checked **December 7, 2026**, except where an earlier article publication date is specified.
