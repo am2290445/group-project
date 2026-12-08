@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tastee Cafe Build A: a bright coffee menu and a demo bag.">
+  <title>Tastee Cafe — Build A</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/app.js" defer></script>
+</head>
+<body class="theme-bright">
+  <a class="skip-link" href="#main">Skip to menu</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <img src="../assets/tastee-mark.svg" alt="Tastee Cafe mug with T-shaped steam">
+      <span>Tastee Cafe</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Coffee menu</a>
+      <a href="#about">About us</a>
+      <a href="#rewards">Demo rewards</a>
+      <a href="#hours">Hours</a>
+      <a href="#bag">My bag <span class="bag-count" data-bag-count>0</span></a>
+      <a class="version-link" href="../build-b/">Try Build B</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page-wrap">
+    <section class="hero hero-bright" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Build A · Bright and cheerful</p>
+        <h1 id="hero-title">A little color. A good cup.</h1>
+        <p class="hero-text">Start with House Coffee, a simple brewed cup. Or pick a flavor that sounds good today.</p>
+        <p class="hero-feature">House Coffee <strong>$2.75 draft</strong></p>
+        <p class="concept-label">Tastee Cafe is a proposed café concept. Menu and prices are draft examples.</p>
+        <a class="button button-bright" href="#menu">Choose a coffee</a>
+      </div>
+      <img class="hero-photo" src="../assets/coffee-build-a.png" alt="Iced vanilla coffee and a small espresso cup on a bright café table">
+    </section>
+
+    <section id="about" class="about-card" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">About the cafe</p>
+        <h2 id="about-title">A welcoming coffee break for students.</h2>
+      </div>
+      <p>Tastee Cafe is a proposed café concept for students looking for a comfortable place to grab a familiar coffee, meet a classmate, or take a study break. The sample menu includes House Coffee and flavor choices such as vanilla, caramel, and mocha. The mug with T-shaped steam is the concept logo. Proposed hours are Wednesday through Monday, 6:00 AM–4:00 PM; closed Tuesdays. The café, its location, and these details are a class concept, not a confirmed business.</p>
+    </section>
+
+    <section id="rewards" class="rewards-card" aria-labelledby="rewards-title">
+      <div>
+        <p class="eyebrow">Pretend rewards · Demo only</p>
+        <h2 id="rewards-title">Tastee Treats</h2>
+        <p>Preview a sample rewards idea: 10 pretend points for each drink in your bag. 100 pretend points could be a sample free drink.</p>
+        <p class="tiny-note">This is a classroom example. No real points, account, or reward are issued.</p>
+      </div>
+      <p class="points-display"><strong data-demo-points>0</strong><span>demo points in this bag</span></p>
+    </section>
+
+    <section id="menu" class="menu-section" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <p class="eyebrow">Coffee menu · Draft concept</p>
+        <h2 id="menu-title">Pick your coffee</h2>
+        <p>These sample drinks are here to show how the menu could work. Prices are drafts, not current café prices.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <span class="product-label">Classic</span>
+          <h3>House Coffee</h3>
+          <p>Simple brewed coffee.</p>
+          <p class="product-price">$2.75</p>
+          <button class="button button-small" type="button" data-add-to-bag="house-coffee">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <span class="product-label">Espresso</span>
+          <h3>Americano</h3>
+          <p>Espresso with hot water.</p>
+          <p class="product-price">$3.25</p>
+          <button class="button button-small" type="button" data-add-to-bag="americano">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <span class="product-label">Flavored latte</span>
+          <h3>Vanilla Latte</h3>
+          <p>Espresso, milk, and vanilla flavor.</p>
+          <p class="product-price">$4.50</p>
+          <button class="button button-small" type="button" data-add-to-bag="vanilla-latte">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <span class="product-label">Flavored latte</span>
+          <h3>Caramel Latte</h3>
+          <p>Espresso, milk, and caramel flavor.</p>
+          <p class="product-price">$4.50</p>
+          <button class="button button-small" type="button" data-add-to-bag="caramel-latte">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <span class="product-label">Flavored latte</span>
+          <h3>Mocha Latte</h3>
+          <p>Espresso, milk, and chocolate flavor.</p>
+          <p class="product-price">$4.75</p>
+          <button class="button button-small" type="button" data-add-to-bag="mocha-latte">Add to bag</button>
+        </article>
+        <article class="product-card">
+          <span class="product-label">Iced coffee</span>
+          <h3>Iced Cold Brew</h3>
+          <p>Cold-brew coffee served over ice.</p>
+          <p class="product-price">$4.25</p>
+          <button class="button button-small" type="button" data-add-to-bag="iced-cold-brew">Add to bag</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="bag" class="bag-panel" aria-labelledby="bag-title">
+      <div class="section-heading">
+        <p class="eyebrow">Practice only</p>
+        <h2 id="bag-title">Your demo bag</h2>
+        <p>Added coffees stay in this browser for the demo. Nothing is sent to a café.</p>
+      </div>
+      <div data-bag-items aria-live="polite"><p class="empty-bag">Your bag is empty. Add a coffee to try it.</p></div>
+      <div class="bag-total"><span>Draft total</span><strong data-bag-total>$0.00</strong></div>
+      <button class="button button-disabled" type="button" disabled>Checkout unavailable in this demo</button>
+      <button class="text-button" type="button" data-clear-bag>Clear demo bag</button>
+      <p class="tiny-note" data-bag-message role="status" aria-live="polite">This demo cannot place or pay for an order.</p>
+    </section>
+
+    <section id="hours" class="hours-strip" aria-labelledby="hours-title">
+      <div>
+        <p class="eyebrow">Proposed hours</p>
+        <h2 id="hours-title">6:00 AM–4:00 PM</h2>
+      </div>
+      <p>Wednesday–Monday · Closed Tuesdays</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Tastee Cafe · Build A</p>
+    <p>Inspired by the bright, quick-service energy common in large coffee menus. No outside brand logos or product claims are used.</p>
+    <p><a href="../build-b/">Compare with Build B</a> · <a href="../PLAN.md">Project plan</a></p>
+  </footer>
+</body>
+</html>
