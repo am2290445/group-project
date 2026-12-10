@@ -19,7 +19,7 @@ Tastee Cafe ☕ — IS117 Group Project
 
 - **Repository:** [am2290445/group-project](https://github.com/am2290445/group-project)
 - **Build A:** [build-a/](https://am2290445.github.io/group-project/build-a/) *(expected Pages URL; verify after publishing)*
-- **Build B:** [build-b/](https://am2290445.github.io/group-project/build-b/) *(expected Pages URL; verify after publishing)*
+- **Build B:** [build-b/][(https://mishkhurshid.github.io/is117-group-business/))] 
 - **Build record:** [PLAN.md](PLAN.md#build-a-b)
 
 ## Team
