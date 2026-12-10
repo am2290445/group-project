@@ -1,113 +1,82 @@
-# Tastee Cafe - Project Research
+# Tastee Cafe — Café Research
 
 **Course:** IS117 group project  
-**Research focus:** What visitors notice first on café websites, how product choices are presented, and how a small Tastee Cafe concept site could help someone decide what to try.  
-**Sources checked:** December 7, 2026, unless a publication date is shown.  
-**Research status:** Initial desk research. The proposed Tastee Cafe audience, menu, prices, schedule, and design have not been validated with customers or an operating business.
+**Research focus:** Café website presentation, menu discovery, and a student-friendly class concept.  
+**Sources checked:** December 10, 2026.  
+**Status:** Desk research only. Tastee Cafe is a proposed concept; its business, menu, prices, hours, and ordering service are not verified real-world facts.
 
 ## Research question
 
-When someone opens a café website on a phone or computer, what should they see first to help them decide what to order or learn more? We reviewed official websites for Dunkin’, Starbucks, and Hamilatte, then used the observations to frame a small comparison for the proposed Tastee Cafe concept.
+What can visitors learn quickly from the websites of Dunkin’, Starbucks, and Gregorys Coffee, and how can Tastee Cafe use broad design lessons to make an original, appealing café website? “Gregory Cafe” in the project request refers to the real brand whose official website uses the name **Gregorys Coffee**.
 
-## Source review
+## Café comparison
 
-| Café | What the reviewed source shows | Evidence and limits |
+| Reference | What the official site presents | Design lesson and limits |
 | --- | --- | --- |
-| **Dunkin’** | Its official menu has featured collections and a menu organized into categories such as coffee, hot drinks, bakery, sandwiches, and snacks. The official site also promotes online ordering and Dunkin’ Rewards. | The menu layout is evidence that Dunkin’ uses both featured selections and categories. Specific products, promotions, category counts, and prices can change. This review does not establish what Tastee Cafe visitors prefer. Sources 1–2. |
-| **Starbucks** | Its official menu groups products into areas including coffee and espresso, tea, refreshment, food, and at-home coffee. Its Rewards page explains Stars, benefits, and joining. | The menu and rewards pages support observations about product categories and loyalty information. They are separate pages; the rewards content is not evidence that a small café concept needs a rewards program. Availability can depend on location. Sources 3–4. |
-| **Hamilatte** | Its official page describes its coffee and bean sourcing, invites visitors to subscribe for promotions and menu updates, and displays “Coming Soon.” A 2024 local article reports signature drinks, baked goods, and a Hamilton Township address. | The official page is the business’s own description; its quality wording is not an independent assessment. The news article is dated January 2024, so its menu and location details must be rechecked before treating them as current. Sources 5–6. |
+| **Dunkin’** | A menu organized into drink and food categories, featured choices, online ordering, and a rewards program. | A colorful, fast-to-scan layout can make common choices and the next action easy to spot. The menu and offers change; this does not tell us what Tastee Cafe visitors prefer. |
+| **Starbucks** | A categorized menu plus separate pages for rewards, brand stories, and ordering. | Clear navigation can connect menu browsing with café storytelling. A small class prototype does not need the full feature set of a large chain. |
+| **Gregorys Coffee** | Named coffee blends with flavor notes and brewing suggestions, supported by product photography and editorial storytelling. | Short, specific descriptions and appealing photos can make products feel distinct. Those descriptions are Gregorys’ own claims, not independent quality evidence or proof of Tastee Cafe recipes. |
 
-### Source-by-source notes
+## Source links and checking
 
-#### Dunkin’
+These are first-party business pages. They document how each company presents itself, not independent product quality, customer satisfaction, or student preferences. Pages were accessed December 10, 2026; recheck before citing changing menus, prices, promotions, or availability.
 
-- The [official Dunkin’ menu](https://www.dunkindonuts.com/menu/) presents featured groups and category browsing. This supports a factual description of how that page organizes products, not a conclusion about which layout works best for our users.
-- The [official Dunkin’ Rewards page](https://www.dunkindonuts.com/rewards/) describes rewards and app-related benefits. Those features are outside the planned minimum scope for Tastee Cafe.
-- We did not record a stable item list or price because the site changes featured products and may tailor information. Check the live page again before citing a specific product, promotion, or price.
+1. [Dunkin’ official menu](https://www.dunkindonuts.com/en/menu) — categories and featured items.
+2. [Dunkin’ Rewards](https://www.dunkindonuts.com/en/dunkinrewards) — example of loyalty-program presentation.
+3. [Starbucks official menu](https://www.starbucks.com/menu) — categories and menu browsing.
+4. [Starbucks Rewards](https://www.starbucks.com/rewards) — example of loyalty information.
+5. [Gregorys Coffee — Our Coffee](https://gregoryscoffee.com/pages/our-coffee) — blend descriptions, flavor notes, origins, and brewing suggestions.
+6. [Gregorys Coffee — About](https://gregoryscoffee.com/pages/about) — company story and stated approach.
 
-#### Starbucks
+**Source-checking method:** Prefer current business-owned pages for their own menus and brand presentation. Record the access date. Treat promotional or quality wording as that company’s claim. Verify changing details at the source. Use broad ideas only: do not copy logos, photos, text, or distinctive brand designs.
 
-- The [official Starbucks menu](https://www.starbucks.com/menu) presents product groups for coffee and espresso, tea, refreshments, food, and coffee at home. The page notes that visitors choose a café for item availability.
-- The [official Starbucks Rewards page](https://www.starbucks.com/rewards) describes earning Stars, redeeming rewards, benefits, and joining. This is useful as an example of how a large brand communicates loyalty features; it does not show that Tastee Cafe customers want those features.
-- This review describes page organization only. It is not a complete audit of mobile usability, accessibility, checkout, or every item.
+## Customer and goal
 
-#### Hamilatte
+**Customer hypothesis:** A student or busy young adult who wants an inviting coffee break, a menu that is easy to scan, and a simple way to choose a familiar drink or try a flavor. This is not an official NJIT café or a site promoting NJIT.
 
-- The [Hamilatte official website](https://www.hamilatte.com/) describes the business as serving coffee in Hamilton, mentions carefully sourced beans, invites visitors to subscribe for promotions and menu updates, and currently displays “Coming Soon.” The bean and quality language is the business’s claim.
-- [New Jersey 101.5’s January 28, 2024 article](https://nj1015.com/one-of-njs-best-coffee-shops-is-in-central-jersey/) reports signature drinks, baked goods, and a Hamilton Township address. Because the article is old enough for details to change, verify current information with the business before relying on it.
-- [RWJBarnabas Health’s April 8, 2024 article](https://www.rwjbh.org/blog/2024/april/eliaspresso-s-hamilatte-coffee-tea-generously-do/) reports that HamiLatte held giveback hours and donated $1,000 to support cardiac services at RWJUH Hamilton. This is a past reported event, not evidence of a current partnership or ongoing program.
+**Goal:** Browse the drinks, choose a coffee, review a sample total, and finish a clearly labeled demo order without entering personal or payment details.
 
-## Comparison criteria for the project
+**Finish:** A confirmation number appears and stays available after reloading in the same browser. The demo order is not sent to any café and no purchase is made.
 
-Use the same questions when reviewing each site or testing the two Tastee Cafe builds:
+## Tastee Cafe design direction
 
-1. **First screen:** What is visible without scrolling? Is the page’s main purpose obvious?
-2. **Product discovery:** Can a visitor find a basic coffee, a flavored choice, and food if offered?
-3. **Presentation:** Does the site use categories, featured items, photos, descriptions, or other cues? Are text alternatives available for meaningful images?
-4. **Next step:** Is it clear where to find the menu, hours, or other visit information?
-5. **Trust and honesty:** Are claims specific and supported? Are draft concept details clearly labeled?
-6. **Small-screen clarity:** Can a visitor scan the page on a phone without clipped content or sideways scrolling?
-7. **Source quality and freshness:** Is the information from the business or an outside source, and when was it checked or published?
+Tastee Cafe uses its own mug mark with T-shaped steam, original coffee photography, readable product cards, short descriptions, sample prices, and friendly copy. It borrows only broad presentation lessons: Dunkin’s bright, quick scanning; Starbucks’ clear menu-to-story navigation; and Gregorys Coffee’s editorial product descriptions and coffee imagery.
 
-The first-screen criterion is the primary A/B comparison. Other criteria are shared checks for both versions; do not change menu, colors, hours, or later page sections between the builds if the goal is to understand the effect of the opening screen.
+- **Build A:** Bright coral, orange, yellow, and blue; House Coffee is the lead choice; “Tastee Treats” is a pretend rewards preview.
+- **Build B:** Sage, forest green, cream, and warm brown; flavors lead the hero in a more spacious editorial layout.
+- Both builds use the same photo, draft drinks/prices, hours, bag controls, and demo-order behavior to keep the comparison focused on the first impression and visual direction.
+- The demo has no real account, checkout service, payment processor, café notification, or issued reward.
 
-## What the research suggests—and does not prove
+## Comparison criteria
 
-### Evidence-based observations
+1. **First screen:** Is the café concept clear, and is the next step easy to find?
+2. **Menu discovery:** Can visitors find a basic coffee and a flavored option?
+3. **Ordering clarity:** Can visitors change their bag, understand the draft total, and recognize that the confirmation is only a demo?
+4. **Honesty:** Are the proposed hours, sample prices, rewards, and order status labeled as examples?
+5. **Visual appeal:** Does it feel welcoming and original, without copying a reference brand?
+6. **Access:** Can the main flow be used with a keyboard and on a phone-sized screen?
+7. **Source quality:** Are observations linked to current first-party sources with access dates?
 
-- Dunkin’ and Starbucks both organize broad offerings into categories, and Dunkin’ also uses featured collections. This is evidence of common presentation patterns on those particular brand sites.
-- Hamilatte’s current official page combines a short business description with a mailing-list invitation and a “Coming Soon” notice. Its official page does not currently provide a confirmed full menu, hours, or ordering flow in the reviewed content.
-- The reviewed brands use more features than this class project can reasonably build. Their apps, rewards, accounts, promotions, and ordering systems are not necessary for a small static prototype.
+## Potential customers and peer prompts
 
-### Design implication for Tastee Cafe
-
-Build two clickable, small-screen-friendly pages with the same brand and the same proposed menu. In **Build A**, make basic coffee the leading item in the first screen. In **Build B**, make familiar flavor choices the leading content. Keep the rest of the experience the same so a peer can compare the first impression fairly. Both versions should provide a clear path to the full menu and the project’s proposed hours.
-
-This is a testable design choice, not a claim that either presentation is better. A student who wants something familiar and a student who wants to explore flavors are two possible audiences to consider; no real customer interviews have yet confirmed either group as the primary audience.
-
-## Possible customers and questions to test
-
-These are audience hypotheses for planning, not findings about actual Tastee Cafe customers.
-
-| Possible customer | Possible goal | Ask during peer testing |
+| Potential visitor | Possible need | Ask a peer |
 | --- | --- | --- |
-| Student between classes | Quickly identify a familiar coffee and decide what to try. | What did you notice first? Can you find basic coffee and the hours? What is still unclear? |
-| Person who likes customizing drinks | See flavor choices and understand how they relate to coffee drinks. | Can you tell what the flavor buttons represent? Which choice would you explore, and why? |
-| Nearby resident or commuter | Scan the menu and decide whether the concept fits a visit. | What visit information would you expect? What would you need to know before making a decision? |
+| Student between classes | Choose a familiar coffee quickly. | “What would you order? Show me how you’d complete the demo.” |
+| Student meeting a friend | Compare basic and flavored choices. | “Find one basic coffee and one flavored coffee. What is different?” |
+| Busy commuter or young adult | Scan hours and finish a short order. | “Where are the hours? What tells you the order is only a demo?” |
 
-Have a real peer outside the team attempt the same task in both versions without coaching. Ask them to explain the intended customer task back to the team before or after the comparison. Record what happened and their actual feedback; do not fill those fields with roleplay or invented results.
+Ask a real peer outside the team to explain the task back, then try both versions without coaching. Record actual actions and comments. Roleplay can help brainstorm, but it is not evidence from a real user.
 
-## Concept details to keep distinct from research facts
+## Proposed details and assumptions to test
 
-Tastee Cafe is a **proposed student-friendly café concept**, not a verified operating business. The following items are project directions supplied or selected by the team; none are supported by the café comparison sources above:
+The project owner proposed hours of **6:00 AM–4:00 PM, Wednesday through Monday; closed Tuesdays**. Sample drinks include House Coffee, Americano, Vanilla Latte, Caramel Latte, Mocha Latte, and Iced Cold Brew. Prices on the pages are fictional planning examples. The concept has no confirmed location, staff, inventory, ingredients, or operating business.
 
-- **Brand mark:** a coffee mug with steam shaped like a capital T.
-- **Proposed hours:** 6:00 AM–4:00 PM. Days of the week are not yet specified.
-- **Draft menu examples:** House Coffee, Americano, Vanilla Latte, Caramel Latte, Mocha Latte, Honey Cinnamon Latte, Iced Cold Brew, and Blueberry Muffin.
-- **Draft prices:** any prices displayed in the prototypes are invented planning values and must remain labeled as draft concept prices until the team confirms them.
-- **Location:** not part of the concept page, as requested by the project owner.
+| Assumption | How to test it |
+| --- | --- |
+| Visitors can tell quickly that Tastee Cafe is a welcoming coffee concept. | Ask what the site offers after showing only the first screen. |
+| A basic-coffee or flavor-led opening changes what people notice. | Give the same ordering task on both builds and ask what they saw first. |
+| The demo confirmation does not look like a real submitted order. | Ask the peer to explain what happened after “Place demo order.” |
+| A photo and short descriptions help visitors choose. | Ask which drink they would explore and what influenced the choice. |
+| Hours and sample-price labels are easy to find and understand. | Ask the peer to locate the hours and explain the price label. |
 
-Basic coffee and flavors are illustrative product ideas, not a confirmed recipe or actual menu. Do not state that these items are sold, available today, made with particular ingredients, or priced by a real café. The demo selection should be labeled as a local browser demonstration; it must not imply that an order was sent or placed.
-
-## Assumptions to test
-
-| Assumption | Why it matters | How to test it |
-| --- | --- | --- |
-| A basic coffee first screen helps visitors quickly understand the everyday offer. | This is the central Build A idea. | Give a peer the same task on A and B without coaching; note where they look and whether they find House Coffee. |
-| Flavor choices first make the concept feel more inviting and help visitors choose. | This is the central Build B idea. | Ask the peer to find a flavored latte and explain the first screen in their own words. |
-| The hours and menu are easy to find after the opening screen. | A first screen is not useful if key details are hidden. | Ask the peer to find the hours and compare two menu options in each version. |
-| The proposed menu and draft prices feel understandable as a concept. | Visitors could mistake invented details for real business facts. | Ask what the “proposed concept” and “draft price” labels mean; revise if unclear. |
-
-Record the number of people tested and their actual actions. One peer’s result is useful feedback for revision but cannot represent all customers.
-
-## Sources
-
-All live webpages below were checked **December 7, 2026**, except where an earlier article publication date is specified.
-
-1. [Dunkin’ official menu](https://www.dunkindonuts.com/menu/) — category and featured-product presentation. Accessed December 7, 2026.
-2. [Dunkin’ official Rewards page](https://www.dunkindonuts.com/rewards/) — rewards and app-related presentation. Accessed December 7, 2026.
-3. [Starbucks official menu](https://www.starbucks.com/menu) — product categories and café-specific availability note. Accessed December 7, 2026.
-4. [Starbucks official Rewards page](https://www.starbucks.com/rewards) — Stars, rewards, benefits, and joining. Accessed December 7, 2026.
-5. [Hamilatte official website](https://www.hamilatte.com/) — business description, mailing-list invitation, and “Coming Soon” message. Accessed December 7, 2026.
-6. [New Jersey 101.5, “One of NJ’s best coffee shops is in Central Jersey”](https://nj1015.com/one-of-njs-best-coffee-shops-is-in-central-jersey/) — published January 28, 2024; reports drinks, baked goods, and Hamilton Township address. Accessed December 7, 2026.
-7. [RWJBarnabas Health, “Eliaspresso’s HamiLatte Coffee & Tea Generously Donates in Support of Cardiac Services at RWJUH Hamilton”](https://www.rwjbh.org/blog/2024/april/eliaspresso-s-hamilatte-coffee-tea-generously-do/) — published April 8, 2024; reports a past donation and giveback hours. Accessed December 7, 2026.
+This is a small desk review, not customer research. Do not claim a winning design until peers have tried both builds. Keep demo-order data in that browser only; collect no name, email, phone, address, location, or payment information.
