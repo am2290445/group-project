@@ -1,71 +1,92 @@
+# Tastee Cafe Project Plan
+
 **Course:** IS117  
 **Repository:** [am2290445/group-project](https://github.com/am2290445/group-project)  
-**Status:** Two local website versions are prepared. GitHub Pages deployment, live-link checks, outside-peer feedback, and the improvement retry are still pending.
+**Status:** Two website versions are planned for a class café concept. Record actual deployment, peer feedback, and changes only after they happen.
 
-This record separates the concept from verified café facts. The two versions are class prototypes; neither sends orders or accepts payment.
+Tastee Cafe is a proposed business concept, not an operating café. Menu items, hours, prices, the pretend rewards preview, and all orders are examples for the project.
 
 ## Plan
 
-### Research basis and customer
+### Customer, goal, and finish
 
-The [research record](RESEARCH.md) reviews official Dunkin’, Starbucks, and Hamilatte pages. It notes that Dunkin’ and Starbucks use broad menu categories, and that Dunkin’ also highlights selected items. Hamilatte’s official page currently shows “Coming Soon” and an updates signup. These are observations about those pages, not proof about Tastee Cafe customers.
+**Customer:** A student or busy young adult who wants a friendly coffee stop and an easy menu. The concept should appeal to an average student and is not an official NJIT café or promotion for NJIT.
 
-**Proposed customer:** A student or commuter who wants to quickly choose a coffee before continuing their day. This is a hypothesis to check with a real classmate.
+**Goal:** Browse drinks, choose a familiar or flavored coffee, review a sample total, and complete a simple online order demo.
 
-**Goal:** Find a basic coffee or flavored drink, see the proposed hours, add a drink to a bag, and understand what happens next.
+**Finish:** The site shows a demo confirmation number. The latest sample order remains visible after reloading in the same browser. The site does not send the order to a café, collect payment, or request personal information.
 
-**Finish:** The visitor sees the item and draft total in the demo bag. Checkout is disabled and clearly labeled. The item stays in that same browser if the visitor reloads. No purchase is made and no order is sent.
+### Research and design choice
 
-### Two approaches and their tools
+The [research record](RESEARCH.md) compares Dunkin’, Starbucks, and Gregorys Coffee. We borrow broad lessons—Dunkin’s bright scanning, Starbucks’ clear menu/story navigation, and Gregorys Coffee’s editorial drink presentation—while using original Tastee Cafe wording, logo, layouts, and generated imagery.
 
-| Version | First impression and design | Tools | What we want to learn |
+| Version | First screen | Tools | Question |
 | --- | --- | --- | --- |
-| **Build A — bright coffee stop** | Bright coral, orange, yellow, and blue accents; coffee photo; a pretend rewards preview. Broad inspiration from the colorful, quick-service feel of Dunkin’ menus. No Dunkin’ logo, branding, or copied text. | HTML for menu and bag sections; shared CSS for layout and colors; JavaScript for adding/removing items, bag total, local saving, and sample reward points. | Does a bright look and visible sample rewards idea make the concept feel easy and inviting? |
-| **Build B — earthy coffeehouse** | Forest green, warm cream, wood tones, and a latte photo. Broad inspiration from Starbucks’ natural, coffeehouse presentation. No Starbucks logo, branding, or copied text. | The same HTML structure, shared CSS, and JavaScript bag as Build A. | Does a calmer, craft-style look help visitors browse the same coffee choices? |
+| **Build A — bright café stop** | Coral, orange, yellow, and blue; House Coffee leads; a clearly pretend Tastee Treats points preview. | HTML for content; shared CSS for responsive styling; JavaScript for the bag, sample order, and local demo points. | Does a vivid, quick-to-scan opening help a student choose? |
+| **Build B — calm coffeehouse** | Sage, forest green, cream, and warm brown; flavor choices lead in a spacious editorial layout. | Same HTML content model and JavaScript behavior as A; shared CSS with a different theme and layout. | Does a calmer, story-led opening help a student explore drinks? |
 
-Keep the comparison manageable: same six coffee examples, same draft prices, same demo bag, same hours, and the same disabled checkout. Build A’s “Tastee Treats” points are a clearly marked pretend demonstration, not an actual rewards program. The main version differences are the visual style and the optional rewards preview.
+Both versions use the same menu, sample prices, hours, photo, bag controls, and demo-order flow. The first screen, visual direction, and Build A’s extra pretend rewards preview are the intended comparison. Neither copies a reference brand.
 
-### Brand, menu, and hours
+### Concept details
 
-- **Logo:** Mug with steam shaped like a capital T.
-- **Build A colors:** Brighter and more playful, using coral/orange, yellow, and blue accents.
-- **Build B colors:** Earthier, using forest green, warm cream, and wood-brown accents.
-- **Proposed hours:** 6:00 AM–4:00 PM. Days of operation are not specified.
-- **Draft coffee examples:** House Coffee ($2.75), Americano ($3.25), Vanilla Latte ($4.50), Caramel Latte ($4.50), Mocha Latte ($4.75), and Iced Cold Brew ($4.25). These are sample concept prices, not verified business prices.
-- **Generated photos:** Original coffee images created for this project. They do not show either competitor’s branding.
-- **Honest presentation:** Label the café, hours, menu, prices, rewards preview, bag, and totals as a proposed concept or demo. Avoid real availability, ingredients, popularity, or quality claims. The bag is not an order form.
+- **Logo:** Coffee mug with steam shaped like a capital T.
+- **Hours:** Proposed 6:00 AM–4:00 PM, Wednesday through Monday; closed Tuesdays.
+- **Example drinks:** House Coffee, Americano, Vanilla Latte, Caramel Latte, Mocha Latte, and Iced Cold Brew.
+- **Sample prices:** Draft values for a school project; not real café prices.
+- **Persuasion:** Use appetizing imagery, clear drink descriptions, and an easy next step. Avoid unsupported claims about quality, popularity, ingredients, health, or actual availability.
 
 ### User stories
 
-1. **Choose basic coffee.** Open a version → find House Coffee → press “Add to bag.” **Expected result:** The bag count increases and House Coffee appears with its draft price.
-2. **Choose a flavor.** Open the menu → find Vanilla, Caramel, or Mocha Latte → add one. **Expected result:** The selected drink appears in the demo bag and the total updates.
-3. **Review the bag.** Add two drinks → review quantities and draft total → remove one or clear the bag. **Expected result:** The bag and total update correctly.
-4. **Check that purchase is unavailable.** Open the bag → inspect the checkout control. **Expected result:** The control is disabled and the page says the demo cannot purchase or send an order.
-5. **Use a phone and keyboard.** Use Tab/Shift+Tab and Enter/Space, then view the page at phone width. **Expected result:** Controls work without a mouse, focus is visible, and the menu and bag fit the screen.
+1. **Order a familiar coffee:** Open a build → find House Coffee → add it to the bag → review the total. **Expected:** House Coffee and the sample price appear in the bag.
+2. **Try a flavor:** Open the menu → choose Vanilla, Caramel, or Mocha Latte → add it. **Expected:** The chosen drink appears and the total changes.
+3. **Adjust an order:** Add two drinks → use plus, minus, or remove → review the bag. **Expected:** Quantity, bag count, and total update.
+4. **Complete a demo order:** Review the bag → press “Place demo order.” **Expected:** The bag clears and a labeled sample confirmation number appears; the page says no order was sent and no payment taken.
+5. **Return after reload:** Reload the same build in the same browser. **Expected:** The latest demo confirmation remains visible and can be cleared from that device.
 
-### Demo bag and privacy
+### Demo order and privacy
 
-JavaScript stores only a menu item ID and quantity in browser `localStorage` under `tastee_demo_bag_v1`. On reload, the page reads those values and displays the bag again. The draft total is calculated from the sample menu prices. The Build A demo-points number is calculated from the current bag count; it is not saved as earned points. Build A’s pretend rule is 10 demo points per drink, with 100 as an example reward threshold. The preview does not create a real account or issue points.
+JavaScript stores only sample menu IDs and quantities under tastee_demo_bag_v1, plus the latest generated confirmation ID, timestamp, item IDs, quantities, draft total, and “demo only” status under tastee_demo_order_v1 in browser localStorage. No data goes to a server. No name, email, phone, address, location, or payment data is requested. A clear control removes the saved confirmation from the device. Tastee Treats points in Build A are pretend and calculated only for the demo; no account or reward is created.
 
-Do not collect names, email addresses, phone numbers, location, or payment details. A disabled checkout must remain disabled. If browser storage is unavailable, show that the bag may not stay after reload. A clear-bag control lets a visitor remove their local demo items.
+### Fair task ownership and review
 
-### Fair work split and peer feedback
+Fill names in with the team before submission; do not assign work retroactively. Each task owner and reviewer must be different people.
 
-Fill in actual owners and reviewers. Each work item needs a different reviewer. Assignments are open until the team confirms names and responsibilities.
+| Work area | Owner | Different reviewer | Evidence to keep |
+| --- | --- | --- | --- |
+| Visual design and photo placement | [Name / GitHub username] | [Name / GitHub username] | Sketch or design notes and the reviewed page |
+| Build A HTML/CSS | [Name / GitHub username] | [Name / GitHub username] | Commit or file link and reviewer note |
+| Build B HTML/CSS | [Name / GitHub username] | [Name / GitHub username] | Commit or file link and reviewer note |
+| Bag and demo-order JavaScript | [Name / GitHub username] | [Name / GitHub username] | Commit and reload check |
+| Keyboard, phone, and peer test | [Name / GitHub username] | [Name / GitHub username] | Actual results and follow-up change |
+
+**Team record:** Add each member’s name, GitHub username, and real contribution. Keep unfinished work marked in progress. Do not invent peer feedback or test results. Have a real classmate explain the customer task back, then try the same task in each build without coaching.
 
 ### AI review, checks, and measurement
 
-Review AI suggestions one decision at a time. Start with the customer and task, then the two visual directions, then the user stories and checks. Read and revise each suggestion before asking for code. Check factual suggestions against the research sources. Record what was accepted, changed, or rejected and why.
+Use AI one decision at a time: review research claims and source links; compare the two first screens; review user stories and accessibility; then consider code suggestions. The team must read, verify, and revise suggestions before use. Cite the research, not AI, for business facts.
 
-- **Keyboard check:** Tab and Shift+Tab through links and buttons; use Enter or Space; confirm visible focus and clear messages.
-- **Phone check:** Open both versions on a phone or at a phone-sized screen; check for clipped text, sideways scrolling, and difficult tap targets.
-- **Privacy check:** Confirm the checkout stays disabled and the only saved data is sample item IDs and quantities. Clear the bag after a shared-device demo.
-- **Measure:** Count how many participants can add a drink, find the bag total, and explain that checkout is unavailable without help. A simple tally sheet and stopwatch are enough. Report the number tested and actual observations.
+- **Keyboard:** Tab/Shift+Tab through navigation, menu buttons, and bag controls; use Enter/Space; check visible focus and confirmation announcements.
+- **Phone:** Open both pages on a phone or narrow viewport; look for clipped text, sideways scrolling, and controls that are hard to tap.
+- **Privacy:** Check that no personal/payment fields exist and that only demo values are stored in this browser. Clear the order after a shared-device presentation.
+- **Measure:** Count how many peers can finish the same demo-order task without help and note completion time and where they pause. Use a tally sheet and stopwatch; report the actual number tested.
 
-### Project links and submission
+### Build A/B and Improve presentation
 
-- **Plan link for shared project record:** [Plan](https://github.com/am2290445/group-project/blob/main/PLAN.md#plan)
-- **Repository:** [am2290445/group-project](https://github.com/am2290445/group-project)
-- **Build A expected Pages link:** https://am2290445.github.io/group-project/build-a/ *(verify after deployment)*
-- **Build B expected Pages link:** https://am2290445.github.io/group-project/build-b/ *(verify after deployment)*
-- **Publishing setup:** `.github/workflows/deploy.yml` is prepared to publish the static site after a push to `main`. In repository Settings → Pages, choose **GitHub Actions** as the source, then verify the workflow run and both live URLs.
+1. **Build A/B:** Publish both versions on GitHub Pages. Verify the links and order flow. Have an outside student attempt the same task in both builds without coaching. Record what happened and choose a launch direction based on evidence, not preference alone.
+2. **Improve:** Give a real classmate one customer task, note where they get stuck, make at least one meaningful change, and have the reviewer repeat the task. Link the peer’s issue/feedback, the fix, and retry. State remaining limits.
+
+### Demo Day presentation
+
+Use the portfolio project articles to present; slides are optional. Start with a slide or screenshot that introduces the customer problem and audience, then show the chosen live build from start to finish: name the customer and goal, choose a coffee, add it to the bag, place the demo order, and show the confirmation. Explain why the team chose this version over the other using the comparison and actual peer evidence. Close with the result, what the team learned, and what it would try next. Leave time for questions.
+
+Each member should show one thing they built, one teammate’s change they reviewed, and what happened. Include the problem, working solution, one check, and what changed. Keep full career reflection private in Canvas. Do not present invented feedback or call a demo order a real purchase.
+
+## Project links
+
+- [Repository](https://github.com/am2290445/group-project)
+- [Research and source links](RESEARCH.md)
+- [Build A — expected Pages link](https://am2290445.github.io/group-project/build-a/)
+- [Build B — expected Pages link](https://am2290445.github.io/group-project/build-b/)
+- [One-page project hub](https://am2290445.github.io/group-project/)
+
+Verify GitHub Pages deployment and both builds before sharing live links. The planned Pages links are not evidence that publishing or testing has succeeded.
